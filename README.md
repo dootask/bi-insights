@@ -1,17 +1,38 @@
-# Cross-Project BI Insights (`bi-insights`)
+# Cross-Project BI Insights
 
-A Jira eazyBI-style **Cross-Project Efficiency & Workload BI Cockpit** plugin for DooTask v2, built with a **100% MoonBit 1.0 Native single-binary backend**, **SQLite WAL**, and **React 19 + Tailwind v4 + Radix UI** SPA frontend.
+Connect directly to real DooTask projects and tasks for instant executive visibility into velocity, bottlenecks, and workload—no manual spreadsheets needed.
 
-## Core Capabilities
+<!-- github-only-start -->
+![Cross-Project BI Insights Preview](docs/preview.png)
+<!-- github-only-end -->
 
-- **Zero Manual Entry, Real DooTask Data**: Incremental sync engine pulls real projects (`api/project/lists`) and tasks (`api/project/task/lists`) via user app token or background `dts_` service token into local SQLite (`projects_cache`, `tasks_cache`, `daily_snapshots`, `sync_runs`). Respects strict per-user project permissions—no fake/mock projects.
-- **Portfolio Overview & Traffic-Light Health Board**: Executive KPIs (Active Projects, In-Progress Tasks, On-Time Delivery Rate, Overdue Tasks, Stale Risks) and automatic Green / Yellow / Red project health grading.
-- **Delivery Trend & Cycle Analytics**: Switch between Last 7d / 14d / 30d or Custom date range to inspect daily Created vs Completed bars, Remaining burndown line, On-Time Delivery Rate, average cycle days, and Priority Breakdown.
-- **Member Cross-Project Workload Heatmap**: Aggregates active, overdue, high-priority, and 7-day completed tasks across all projects with real circular avatars (`fetchUsers`). Automatically highlights members exceeding `BI_OVERLOAD_THRESHOLD` and supports click-to-inspect open tasks.
-- **Overdue & Stale Risk Drill-Down**: Surfaces all overdue and idle (> `BI_STALE_DAYS`) tasks; click any task to open DooTask's native task detail dialog (`openTask`), or send a one-click nudge message to assignees.
-- **Saved Custom Report Views, Weekly Group Digests & 3-Sheet Excel Export**: Bookmark filter presets, schedule weekly Markdown reports to DooTask group chats (with instant test send), and export a 3-worksheet `.xlsx` report via a 60s one-time download link.
+## Key Features
 
-## Architecture & Performance
+- **Executive KPI Cockpit**: View active tasks, weekly completions, overdue counts, and stalled risks across projects.
+- **Throughput & Delivery Trends**: Visualize created vs. completed trends to spot growing backlogs early.
+- **Member Workload Matrix**: Compare active task counts and overdue pressure across teammates to rebalance work.
+- **Bottleneck & Risk Radar**: Automatically surface stalled or at-risk tasks with direct drill-down.
+- **Scheduled Digests & Export**: Send automated periodic summaries to management chats and export Excel reports.
 
-- **Single Native Binary**: MoonBit 1.0 Native compiled & stripped on `gcr.io/distroless/cc-debian12` (<= 35 MB).
-- **4-Layer Cold Start Optimization**: Pre-compressed `.br` (q11) + `.gz` (L9) static serving (`serve_static_with_headers`), lazy-loaded `xlsx`/secondary views/drawers, 0ms theme-adaptive inline skeleton, and single-flight app token + parallel bootstrap requests.
+## Ideal For
+
+- Executives & Directors: review company-wide project health in minutes without manual slide decks
+- PMO & Project Managers: catch cross-project delays and overloaded contributors early
+- Team Leads: track sprint throughput and maintain sustainable team workloads
+
+## Quick Start
+
+1. Open the dashboard to automatically analyze accessible DooTask projects and tasks.
+2. Filter by projects and date range, and drill into Overview, Risks, and Workload views.
+3. Enable scheduled chat digests or export an Excel report for leadership reviews.
+
+<!-- github-only-start -->
+---
+
+## About DooTask
+
+This plugin is built for **[DooTask](https://github.com/kuaifan/dootask)**, an open-source project collaboration and team messaging platform. Install it with one click from the DooTask App Store.
+
+- Main Repository: [https://github.com/kuaifan/dootask](https://github.com/kuaifan/dootask)
+- Website: [https://www.dootask.com](https://www.dootask.com)
+<!-- github-only-end -->
