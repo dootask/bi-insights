@@ -1,6 +1,6 @@
 name = "dootask/bi_insights_server"
 
-version = "0.1.0"
+version = "0.1.3"
 
 description = "MoonBit 1.0 Native backend server for DooTask Cross-Project BI Insights"
 
