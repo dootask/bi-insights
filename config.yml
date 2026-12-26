@@ -1,0 +1,20 @@
+name:
+  en: Cross-Project BI Insights
+  zh: 跨项目效能与负荷 BI
+description:
+  en: Jira eazyBI-style cross-project analytics & workload cockpit for DooTask. Powered by real-time incremental sync with portfolio health traffic lights, delivery trends, member workload heatmaps, overdue/stale risk drill-down with one-click task opening & nudge, saved report bookmarks, scheduled weekly group digests, and 3-sheet Excel exports.
+  zh: 类 Jira eazyBI 的跨项目效能与负荷 BI 驾驶舱。基于 DooTask 真实项目与任务增量同步驱动，零手工录入、零假数据，提供组合健康度红绿灯、交付趋势与周期分析、成员跨项目工作负荷热力图、延期/停滞风险穿透清单（一键直达原生任务与催办）、自定义视图书签、每周定时推群管理周报与三工作表 .xlsx 导出。
+author: kuaifan
+website: https://www.dootask.com/
+github: https://github.com/dootask/bi-insights
+tags:
+  - BI
+  - 效能分析
+  - 项目组合
+  - 工作负荷
+  - 风险预警
+  - bi-insights
+categories:
+  - project
+  - data
+  - productivity
