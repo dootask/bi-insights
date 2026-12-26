@@ -367,7 +367,7 @@ export function OverviewView({
         <button
           type="button"
           onClick={() => onNavigateTab('workload')}
-          className="rounded-2xl bg-[var(--block)] p-4 text-left transition-colors bi-hover-block"
+          className="rounded-2xl bg-[var(--block)] p-4 text-left bi-card-hover"
         >
           <div className="flex items-center justify-between text-xs text-[var(--text-2)]">
             <span>{t('kpiInProgress')}</span>
@@ -400,7 +400,7 @@ export function OverviewView({
         <button
           type="button"
           onClick={() => onNavigateTab('risks')}
-          className="rounded-2xl bg-[var(--block)] p-4 text-left transition-colors bi-hover-block"
+          className="rounded-2xl bg-[var(--block)] p-4 text-left bi-card-hover"
         >
           <div className="flex items-center justify-between text-xs text-[var(--text-2)]">
             <span>{t('kpiOverdue')}</span>
@@ -423,7 +423,7 @@ export function OverviewView({
         <button
           type="button"
           onClick={() => onNavigateTab('risks')}
-          className="col-span-2 rounded-2xl bg-[var(--block)] p-4 text-left transition-colors bi-hover-block md:col-span-1"
+          className="col-span-2 rounded-2xl bg-[var(--block)] p-4 text-left bi-card-hover md:col-span-1"
         >
           <div className="flex items-center justify-between text-xs text-[var(--text-2)]">
             <span>{t('kpiStale')}</span>
