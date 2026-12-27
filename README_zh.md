@@ -3,7 +3,10 @@
 直连 DooTask 真实项目与任务数据，无需手工拼 PPT 或汇总 Excel，一张全局驾驶舱看清全公司推进节奏、延期风险与人力负荷。
 
 <!-- github-only-start -->
-![跨项目效能与负荷 BI 驾驶舱界面预览](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="跨项目效能与负荷 BI 驾驶舱界面预览" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## 核心功能

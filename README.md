@@ -3,7 +3,10 @@
 Connect directly to real DooTask projects and tasks for instant executive visibility into velocity, bottlenecks, and workload—no manual spreadsheets needed.
 
 <!-- github-only-start -->
-![Cross-Project BI Insights Preview](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="Cross-Project BI Insights Preview" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## Key Features
