@@ -1,6 +1,6 @@
 # Cross-Project BI Insights
 
-Connect directly to real DooTask projects and tasks for instant executive visibility into velocity, bottlenecks, and workload—no manual spreadsheets needed.
+Stop chasing manual status spreadsheets every Friday. Pull live task progress straight from your DooTask projects to spot slipping initiatives and overloaded teammates at a glance, then auto-post weekly digests to your leadership group chats.
 
 <!-- github-only-start -->
 <picture>
@@ -11,23 +11,23 @@ Connect directly to real DooTask projects and tasks for instant executive visibi
 
 ## Key Features
 
-- **Executive KPI Cockpit**: View active tasks, weekly completions, overdue counts, and stalled risks across projects.
-- **Throughput & Delivery Trends**: Visualize created vs. completed trends to spot growing backlogs early.
-- **Member Workload Matrix**: Compare active task counts and overdue pressure across teammates to rebalance work.
-- **Bottleneck & Risk Radar**: Automatically surface stalled or at-risk tasks with direct drill-down.
-- **Scheduled Digests & Export**: Send automated periodic summaries to management chats and export Excel reports.
+- **Project Health Traffic Lights**: Sync directly with real DooTask projects and tasks—zero manual entry. Projects are automatically graded green, yellow, or red by overdue rate, completion progress, and recent activity, and clicking any project focuses the view. Members only see projects they can access, while admins get the full portfolio view.
+- **Delivery Trends & Saved Filter Views**: Compare daily created vs. completed counts and remaining backlog curves to see whether work is closing out or piling up. Save recurring project and date-range filters as personal or team-shared views for quick weekly reviews.
+- **Cross-Project Workload Heatmap**: See every teammate's active task load across all visible projects in one matrix, with overloaded contributors flagged in red automatically. Click any member to slide open their exact task list and rebalance work before burnout hits.
+- **Overdue & Stalled Risk Radar**: Surface both overdue tasks and stalled items that have gone days without updates under **Risks**. Click any task title to open the native DooTask task modal directly, or click **Nudge** to send the assignee a quick follow-up message.
+- **Scheduled Group Digests & 3-Sheet Excel Export**: Pick target DooTask group chats, day, time, and project scope under **Reports** to auto-post weekly summaries covering project health, overload alerts, and top risks (with instant test delivery). Export a three-sheet Excel workbook (Project Health, Member Workload, and Risk Tasks) anytime.
 
 ## Ideal For
 
-- Executives & Directors: review company-wide project health in minutes without manual slide decks
-- PMO & Project Managers: catch cross-project delays and overloaded contributors early
-- Team Leads: track sprint throughput and maintain sustainable team workloads
+- Executives & Directors: review live portfolio health in minutes without waiting on hand-built slide decks
+- PMO & Project Managers: spot cross-project bottlenecks and overloaded teammates early, then nudge blockers on the spot
+- Team Leads: check delivery throughput and keep workloads evenly balanced across sprints
 
 ## Quick Start
 
-1. Open the dashboard to automatically analyze accessible DooTask projects and tasks.
-2. Filter by projects and date range, and drill into Overview, Risks, and Workload views.
-3. Enable scheduled chat digests or export an Excel report for leadership reviews.
+1. Open **BI Insights** from the DooTask app menu and click **Sync Now** on first visit to pull accessible projects and tasks (background sync keeps them fresh afterward).
+2. Filter projects and date ranges in **Overview**, click **Save Current Filter** for views you check often, and switch to **Workload** or **Risks** to inspect overloaded teammates and nudge stalled tasks.
+3. Head to **Reports**, click **New Weekly Schedule** to pick your management group chats, preview with a test send, or export the three-sheet Excel report whenever you need an offline copy.
 
 <!-- github-only-start -->
 ---
