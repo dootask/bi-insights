@@ -222,7 +222,7 @@ pub async fn AppState::sync_from_dootask(
       status: "skipped",
       projects_synced: 0,
       tasks_synced: 0,
-      error_message: "缺少有效的 DooTask 认证令牌，已保留本地缓存",
+      error_message: "缺少有效的认证令牌，已保留本地缓存",
       started_at_ms: now_ms,
       finished_at_ms: @plugin_kit.now_ms(),
     }
@@ -246,7 +246,7 @@ pub async fn AppState::sync_from_dootask(
       status: "failed",
       projects_synced: 0,
       tasks_synced: 0,
-      error_message: "无法连接 DooTask 主服务拉取项目列表，已降级展示上次缓存：\{proj_err}",
+      error_message: "无法连接主服务拉取项目列表，已降级展示上次缓存：\{proj_err}",
       started_at_ms: now_ms,
       finished_at_ms: @plugin_kit.now_ms(),
     }
